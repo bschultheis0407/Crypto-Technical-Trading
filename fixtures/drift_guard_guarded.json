@@ -1,0 +1,23 @@
+{
+  "state": "guarded",
+  "reason_codes": ["calibration_error_warning"],
+  "snapshot_contract": {
+    "snapshot_id": "snap-btc-5m-2026-04-12t034500z",
+    "as_of_ts": "2026-04-12T03:45:00Z",
+    "telemetry_age_sec": 300,
+    "state": "guarded",
+    "reason_codes": ["snapshot_stale_guarded"],
+    "snapshot_contract_compatibility": {
+      "state": "compatible",
+      "reason_codes": []
+    }
+  },
+  "metrics": {
+    "telemetry_age_sec": 300
+  },
+  "guard_actions": {
+    "suppress_new_entries": false,
+    "max_concurrent_exposure": 1,
+    "no_trade_widening_bps": 6.0
+  }
+}
